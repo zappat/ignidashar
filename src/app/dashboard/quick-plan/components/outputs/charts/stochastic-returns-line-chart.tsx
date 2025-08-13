@@ -67,6 +67,7 @@ interface StochasticReturnsLineChartProps {
   onAgeSelect: (age: number) => void;
   selectedAge: number;
 }
+
 export default function StochasticReturnsLineChart({ rawChartData, onAgeSelect, selectedAge }: StochasticReturnsLineChartProps) {
   const chartRef = useRef<HTMLDivElement>(null);
   const [clickedOutsideChart, setClickedOutsideChart] = useState(false);
